@@ -7,5 +7,5 @@ We've decided to go with OBS, per the recommendation of ChillHop Music
 Video playlist creation procedure in OBS
 1. Sources
 1. VLC Video Source
-1. Add videos to playlist - refer to video formatting
+1. Add videos to playlist - refer to [video formatting](https://github.com/earthboundhuman/synesthesia/wiki/Video-Formatting)
 1. Check loop playlist and shuffle playlist
