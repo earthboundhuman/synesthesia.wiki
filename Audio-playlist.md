@@ -1,0 +1,1 @@
+We can't stream copyrighted music on Twitch. This solution will be evolving. We have permission to stream ChillHop music, but must credit the artist, which will require a plugin to display "now playing" information.
